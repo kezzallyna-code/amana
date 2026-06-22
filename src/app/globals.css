@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #033022;
+  --color-primary-dark: #022016;
+  --color-secondary: #d3a84b;
+  --color-secondary-hover: #c7a03c;
+  --color-background: #f4efea;
+  --color-foreground: #171717;
+  --color-text-muted: #6b7280;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+/* Custom Utilities */
+@utility text-balance {
+  text-wrap: balance;
+}
