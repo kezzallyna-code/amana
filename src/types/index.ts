@@ -1,4 +1,4 @@
-export type Role = "investor" | "project_owner";
+export type Role = "investor" | "project_owner" | "admin";
 export type SubscriptionPlan = "none" | "base" | "premium";
 export type SubscriptionStatus = "active" | "expired" | "canceled";
 export type VisibilityType = "base" | "premium";
